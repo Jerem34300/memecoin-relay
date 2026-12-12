@@ -49,7 +49,7 @@ export const MAX_ENTRY_FRICTION = 0.06;
 export const MAX_EXIT_FRICTION = 0.12;
 export const MAX_SLIPPAGE_BPS_RESP = 900;
 
-export const POSITION_PCT = 0.25;
+export const POSITION_PCT = 0.18;
 export const MIN_TRADE_USD = 3.5;
 // Per-trade target is capped below; POSITION_PCT is a ceiling on a slice of equity.
 export const HARD_STOP = -0.12;
@@ -59,11 +59,11 @@ export const TRAIL_GIVEBACK = 0.12;
 export const TIME_STOP_MS = 8 * 60 * 60 * 1000;
 export const TIME_STOP_MIN_PNL = 0.1;
 export const DAILY_DRAWDOWN = -0.25;
-export const MAX_ENTRIES_PER_DAY = 35;
-export const MAX_MOMENTUM_ENTRIES_PER_DAY = 10;
-export const MAX_POSITIONS_SMALL = 3;
+export const MAX_ENTRIES_PER_DAY = 50;
+export const MAX_MOMENTUM_ENTRIES_PER_DAY = 15;
+export const MAX_POSITIONS_SMALL = 6;
 export const SMALL_EQUITY_USD = 30;
-export const MAX_POSITIONS_LARGE = 3;
+export const MAX_POSITIONS_LARGE = 6;
 export const MAX_RUG_SCORE = 35;
 export const MAX_TOP_HOLDER_PCT = 18;
 export const MAX_TOP10_PCT = 50;
@@ -102,15 +102,15 @@ export const DIP_TIME_STOP_MS = 20 * 60 * 1000;
 export const DIP_TIME_STOP_MIN_PNL = 0.03;
 export const DIP_MAX_ROUND_TRIP = 0.025;
 export const DIP_TP_BUFFER = 0.045;
-export const DIP_MAX_TRADE_USD = 7.5;
-export const DIP_MAX_ENTRIES_PER_TICK = 2;
+export const DIP_MAX_TRADE_USD = 5.0;
+export const DIP_MAX_ENTRIES_PER_TICK = 3;
 export const DIP_WATCHLIST_SIZE = 30;
 export const NET_FEE_LAMPORTS_PER_TX = 25_000;
 
 // Master switch for NEW spot buys (open positions are always managed).
 export const SPOT_ENTRIES_ENABLED = true;
 export const STRATEGY_MODE = 'dip-rebound';
-export const STRATEGY_BLURB_FR = "Mode agressif activé le 12/12 : achats sur rebond (dès 3 % de baisse) ET sur élan (momentum réactivé), jusqu'à 3 positions en même temps, mises jusqu'à 7,50 $, 35 achats max par jour, pause courte (10 min). Les sécurités restent actives : filtre anti-arnaque, vente vers +6 à 8 %, coupe-perte à −5 % (rebond) ou −12 % (élan), arrêt auto si −25 % sur la journée.";
+export const STRATEGY_BLURB_FR = "Mode agressif activé le 12/12 : achats sur rebond (dès 3 % de baisse) ET sur élan (momentum réactivé), jusqu'à 6 positions en même temps, mises jusqu'à 5 $, 50 achats max par jour, pause courte (10 min). Les sécurités restent actives : filtre anti-arnaque, vente vers +6 à 8 %, coupe-perte à −5 % (rebond) ou −12 % (élan), arrêt auto si −25 % sur la journée.";
 export const RUGCHECK_CACHE_MS = 20 * 60 * 1000;
 
 export const ALLOWED_DEX = new Set([
